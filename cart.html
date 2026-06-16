@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart</title>
+  <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">zomato</div>
+  <a href="index.html" class="back">← Continue Shopping</a>
+</header>
+
+<!-- CART SECTION -->
+<section class="cart-container">
+
+  <h1>Your Cart 🛒</h1>
+
+  <div id="cartItems" class="cart-items"></div>
+
+  <div class="summary">
+    <h2 id="total">Total: ₹0</h2>
+    <button onclick="placeOrder()">Place Order</button>
+  </div>
+
+</section>
+
+<script src="cart.js"></script>
+</body>
+</html>
